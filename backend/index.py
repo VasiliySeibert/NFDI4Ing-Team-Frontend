@@ -51,19 +51,29 @@ def create_session():
 @app.post("/chat/{session_id}")
 def send_chat_message(session_id: str, chat_message: ChatMessage):
     current_time = datetime.now().strftime("%H:%M")
-    
+
     print(f"Received message for session {session_id}: {chat_message.message} from {chat_message.sender} at {current_time}")
-    
-    response = ChatResponse(
+
+    # Save the user's message to history
+    user_message = ChatResponse(
         id=int(time.time() * 1000),
-        message=f"Echo: {chat_message.message}",
-        sender=chat_message.sender,
+        message=chat_message.message,
+        sender="user",
         timestamp=current_time
     )
-    
+    session_messages.setdefault(session_id, []).append(user_message)
+
+    # Create and save the AI response
+    response = ChatResponse(
+        id=int(time.time() * 1000) + 1,
+        message=f"Echo: {chat_message.message}",
+        sender="betty",
+        timestamp=current_time
+    )
+    session_messages[session_id].append(response)
+
     print(f"Sending response: {response}")
-    session_messages.setdefault(session_id, []).append(response)
-    
+
     return response
         
 @app.get("/chat/{session_id}/history")
