@@ -1,0 +1,93 @@
+export const archetypes = [
+  {
+    id: 'alex',
+    name: 'ALEX',
+    title: 'Bespoke Experiments Specialist',
+    description: 'Alex specializes in creating custom experimental setups and bespoke research solutions tailored to your specific engineering needs.',
+    expertise: ['Custom Experiments', 'Research Design', 'Prototype Development'],
+    image: '/images/archetypes/alex.jpg',
+    color: 'from-pink-500 to-red-500',
+    accent: 'pink',
+    chatColor: '#ec4899',
+    status: 'online',
+    personality: 'Creative and methodical, loves solving unique challenges'
+  },
+  {
+    id: 'betty',
+    name: 'BETTY',
+    title: 'Research Software Engineer',
+    description: 'Betty is an expert in developing robust research software and engineering solutions for complex scientific problems.',
+    expertise: ['Software Development', 'Algorithm Design', 'Code Optimization'],
+    image: '/images/archetypes/betty.jpg',
+    color: 'from-green-500 to-emerald-500',
+    accent: 'green',
+    chatColor: '#10b981',
+    status: 'online',
+    personality: 'Logical and efficient, passionate about clean code'
+  },
+  {
+    id: 'caden',
+    name: 'CADEN',
+    title: 'Data Provenance Expert',
+    description: 'Caden ensures complete traceability and provenance tracking for all your research samples and data workflows.',
+    expertise: ['Data Tracking', 'Quality Assurance', 'Compliance'],
+    image: '/images/archetypes/caden.jpg',
+    color: 'from-blue-500 to-indigo-500',
+    accent: 'blue',
+    chatColor: '#3b82f6',
+    status: 'online',
+    personality: 'Detail-oriented and systematic, ensures data integrity'
+  },
+  {
+    id: 'doris',
+    name: 'DORIS',
+    title: 'High-Performance Computing Specialist',
+    description: 'Doris provides cutting-edge solutions for high-performance computing and precision measurement systems.',
+    expertise: ['HPC Systems', 'Performance Optimization', 'Parallel Computing'],
+    image: '/images/archetypes/doris.jpg',
+    color: 'from-red-500 to-orange-500',
+    accent: 'red',
+    chatColor: '#ef4444',
+    status: 'online',
+    personality: 'Performance-focused and analytical, loves scalable solutions'
+  },
+  {
+    id: 'ellen',
+    name: 'ELLEN',
+    title: 'Heterogeneous Data Specialist',
+    description: 'Ellen specializes in managing and processing diverse data types from multiple sources and formats.',
+    expertise: ['Data Integration', 'Format Conversion', 'Multi-source Analysis'],
+    image: '/images/archetypes/ellen.jpg',
+    color: 'from-orange-500 to-yellow-500',
+    accent: 'orange',
+    chatColor: '#f97316',
+    status: 'online',
+    personality: 'Adaptable and comprehensive, excels at data unification'
+  },
+  {
+    id: 'fiona',
+    name: 'FIONA',
+    title: 'Multi-Device Coordination Expert',
+    description: 'Fiona manages complex multi-participant studies with simultaneous data collection from multiple devices.',
+    expertise: ['Device Synchronization', 'Multi-user Studies', 'Coordination'],
+    image: '/images/archetypes/fiona.jpg',
+    color: 'from-purple-500 to-violet-500',
+    accent: 'purple',
+    chatColor: '#8b5cf6',
+    status: 'online',
+    personality: 'Collaborative and organized, masters complex coordination'
+  },
+  {
+    id: 'group-chat',
+    name: 'GROUP CHAT',
+    title: 'All Archetypes Together',
+    description: 'Engage with all NFDI4ING research experts simultaneously in a collaborative group discussion environment.',
+    expertise: ['Collaborative Research', 'Multi-Expert Consultation', 'Comprehensive Solutions'],
+    image: '/images/group-chat.jpg', 
+    color: 'from-gray-400 to-gray-600',
+    accent: 'gray',
+    chatColor: '#6b7280',
+    status: 'online',
+    personality: 'Collaborative environment with all research experts'
+  }
+]
